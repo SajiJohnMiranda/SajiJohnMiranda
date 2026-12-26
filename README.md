@@ -6,7 +6,7 @@ Based in Bengaluru, India.
 [![PyPI version](https://img.shields.io/pypi/v/docoreai)](https://pypi.org/project/docoreai/)
 [![Downloads](https://static.pepy.tech/badge/docoreai)](https://pepy.tech/projects/docoreai)
 [![Website](https://img.shields.io/badge/Website-docoreai.com-teal)](https://docoreai.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saji%20John-blue)](https://www.linkedin.com/in/saji-john/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saji%20John-blue)](https://www.linkedin.com/in/saji-john-docoreai)
 
 ---
 
